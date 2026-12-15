@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Balakumaran E, a software engineer with 4+ years of experience, including internships, in production software, Python backends, industrial systems and applied AI.">
+  <meta name="description" content="Balakumaran E, a software engineer with 4+ years of experience in production software, Python backends, industrial systems and applied AI.">
   <meta name="theme-color" content="#f7f5ed">
   <title>Balakumaran E · Software Engineer</title>
   <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
@@ -25,7 +25,7 @@
       <div>
         <p class="eyebrow"><span class="dot"></span> Software engineer · Bangalore, India</p>
         <h1 id="title">Balakumaran<br><em>Eswaramoorthy</em></h1>
-        <p class="intro">I’m a software engineer with <strong>4+ years of experience</strong>, including internships. I build semiconductor equipment software, Python backends on AWS and AI tools for engineering teams.</p>
+        <p class="intro">I’m a software engineer with <strong>4+ years of experience</strong>. I build semiconductor equipment software, Python backends on AWS and AI tools for engineering teams.</p>
         <div class="actions">
           <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
           <a class="button secondary" href="balakumaran-resume.pdf" download="Balakumaran Eswaramoorthy - SWE.pdf">Download résumé <span aria-hidden="true">↗</span></a>
@@ -38,32 +38,56 @@
 
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <p class="eyebrow">Selected work</p>
-        <h2 id="work-title">Engineering in practice.</h2>
+        <h2 id="work-title">Selected work</h2>
+        <article class="card flagship">
+          <div>
+            <p class="tag">Evatec &middot; Semiconductor equipment</p>
+            <h3>From manual steps to automated equipment control</h3>
+            <p>I designed Python and C++ control modules and built the Qt/QML interfaces operators use to run equipment. I took features from initial development through production release.</p>
+            <div class="result"><strong>30%</strong><span>lower operator latency after workflow automation</span></div>
+            <details>
+              <summary>How the control software works</summary>
+              <p>I implemented features in multithreaded recipe, job and scheduler services. These services coordinate equipment workflows through events, keeping execution separate from the operator interface.</p>
+            </details>
+          </div>
+          <div class="wafer" aria-hidden="true"></div>
+        </article>
         <div class="cards">
           <article class="card">
-            <p class="tag">Industrial software</p>
-            <h3>Semiconductor equipment control</h3>
-            <p>Developed Python and C++ control modules and Qt/QML interfaces for Evatec equipment. Worked on multithreaded recipe, job and scheduler services from development through production release.</p>
-            <div class="result"><strong>30%</strong><span>lower operator latency through workflow automation</span></div>
+            <p class="tag">CommScope ARRIS &middot; Automation</p>
+            <h3>Capacity planning and reporting</h3>
+            <div class="result"><strong>60%</strong><span>fewer manual planning cycles</span></div>
+            <details>
+              <summary>Planning and reporting workflows</summary>
+              <p>I built a capacity planning application with PHP, MySQL and Python. I also automated recurring status reports with Jenkins and Python, saving at least two hours a day.</p>
+            </details>
           </article>
           <article class="card">
-            <p class="tag">Applied AI</p>
-            <h3>Engineering troubleshooting assistant</h3>
-            <p>Built a retrieval-augmented assistant that uses Jira and engineering documentation to ground incident investigations. Deployed a local language model on embedded hardware.</p>
-            <p class="stack">RAG · Local LLM · Embedded deployment</p>
+            <p class="tag">CommScope ARRIS &middot; Search</p>
+            <h3>Semantic search for QA teams</h3>
+            <div class="result"><strong>35%</strong><span>less time spent on defect triage by 20+ QA engineers</span></div>
+            <details>
+              <summary>How engineers find related defects</summary>
+              <p>I combined Universal Sentence Encoder, TF-IDF and cosine similarity to surface related QA information even when engineers described the same problem in different words.</p>
+            </details>
           </article>
           <article class="card">
-            <p class="tag">Cloud and backend</p>
-            <h3>Serverless API prototype</h3>
-            <p>Built a FastAPI prototype that exposes retrieval-augmented generation through REST APIs on AWS Lambda, with API Gateway and CloudWatch monitoring. Developed Jenkins and Docker workflows and configured EC2 and S3 environments for reproducible deployments.</p>
-            <p class="stack">FastAPI · AWS · Docker · Jenkins</p>
+            <p class="tag">ASM Technologies &middot; Applied AI</p>
+            <h3>Equipment troubleshooting at the edge</h3>
+            <p>I deployed a local assistant on embedded hardware so field operators could get troubleshooting guidance directly at the equipment.</p>
+            <details>
+              <summary>Retrieval and local inference</summary>
+              <p>I designed the system to run retrieval and language model inference on the device. For incident investigations, I also built an assistant that searches Jira issues and engineering documentation for evidence relevant to each question.</p>
+            </details>
           </article>
           <article class="card">
-            <p class="tag">Search and QA</p>
-            <h3>Semantic defect search</h3>
-            <p>Built a semantic search system using Universal Sentence Encoder, TF-IDF and cosine similarity to help more than 20 QA engineers find related defects.</p>
-            <div class="result"><strong>35%</strong><span>less time spent on defect triage</span></div>
+            <p class="tag">ASM Technologies &middot; Backend</p>
+            <h3>Serverless APIs for AI applications</h3>
+            <p>I designed a FastAPI prototype that gives applications a REST interface for retrieval and language generation on AWS.</p>
+            <details>
+              <summary>API design and monitoring</summary>
+              <p>I used microservices design principles to define the API boundaries, connected API Gateway to AWS Lambda and set up CloudWatch monitoring.</p>
+            </details>
           </article>
         </div>
       </div>
@@ -85,13 +109,15 @@
             </div>
           </header>
           <ul>
-            <li><strong>Equipment control.</strong> I develop Python and C++ modules and Qt/QML interfaces for Evatec Equipment Control Software (ECS). My work spans development, integration, debugging and production releases. Automating manual workflows reduced operator latency by 30%.</li>
+            <li><strong>Equipment control.</strong> I develop Python and C++ modules and Qt/QML interfaces for Evatec Equipment Control Software (ECS). I deliver features in Agile/Scrum teams, from development and integration through debugging and production release. Automating manual workflows reduced operator latency by 30%.</li>
             <li><strong>System design.</strong> I work on multithreaded recipe, job and scheduler services within a layered, service-oriented architecture. These services communicate through events.</li>
             <li><strong>Cloud deployment.</strong> I exposed AI and RAG features through REST APIs in a serverless FastAPI prototype. I integrated AWS Lambda and API Gateway and monitored the application with CloudWatch.</li>
             <li><strong>Build automation.</strong> I developed Jenkins CI/CD and Docker workflows and configured EC2 and S3 environments for reproducible deployments.</li>
             <li><strong>Troubleshooting.</strong> I built a retrieval-augmented generation (RAG) assistant that draws on Jira issues and engineering documentation to help engineers investigate incidents. Semantic search retrieves relevant passages so the language model can answer questions in context.</li>
             <li><strong>Edge deployment.</strong> I designed and deployed a local RAG assistant on embedded hardware so field operators could access engineering information while troubleshooting equipment.</li>
             <li><strong>Industrial analytics.</strong> I built Python pipelines to analyze equipment logs and detect anomalies. I extracted features and analyzed historical trends to predict failure risk, support predictive maintenance and forecast sales.</li>
+            <li><strong>Planning and demos.</strong> I worked with my manager, the site lead and the CEO during early project planning and demonstrated new software capabilities to stakeholders.</li>
+            <li><strong>Technical interviews.</strong> I assessed coding, problem-solving and technical depth in interviews for software development and test engineering roles.</li>
             <li><strong>Knowledge sharing and recognition.</strong> I led AI and machine learning sessions for 1,000+ engineers across 5+ product lines. I received two Bright Mind Awards and the Arise Award.</li>
           </ul>
         </article>
@@ -158,7 +184,10 @@
             <li>Data structures and algorithms (DSA)</li>
             <li>SOLID principles</li>
             <li>Design patterns</li>
-            <li>Testing</li>
+            <li>Object-oriented design (OOD)</li>
+            <li>Software development life cycle (SDLC)</li>
+            <li>Agile/Scrum</li>
+            <li>Automated testing</li>
             <li>Debugging</li>
           </ul>
         </div>
@@ -174,6 +203,7 @@
             <li>Concurrency</li>
             <li>Event-driven architecture</li>
             <li>Microservices fundamentals</li>
+            <li>Distributed systems fundamentals</li>
           </ul>
         </div>
         <div>

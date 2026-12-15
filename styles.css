@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   color-scheme: light;
   --paper: #f7f5ed;
   --ink: #18251f;
@@ -30,7 +30,7 @@ h1 { font-size: clamp(2.45rem, 5.85vw, 5.65rem); overflow-wrap: anywhere; }
 h1 em { color: var(--green); }
 h2 { font-size: clamp(2.2rem, 5vw, 4rem); }
 h3 { line-height: 1.2; margin: .45rem 0; font-size: clamp(1.22rem, 2.3vw, 1.65rem); letter-spacing: -.025em; }
-.eyebrow, .tag, .stack { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.eyebrow, .tag { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .eyebrow { color: var(--green); margin: 0 0 1rem; }
 .dot { display: inline-block; width: .55rem; height: .55rem; margin-right: .4rem; border-radius: 50%; background: var(--green); }
 .intro { max-width: 35rem; color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.3rem); margin: 1.45rem 0; }
@@ -42,12 +42,12 @@ h3 { line-height: 1.2; margin: .45rem 0; font-size: clamp(1.22rem, 2.3vw, 1.65re
 .portrait { margin: 0; overflow: hidden; border-radius: 47% 47% 1rem 1rem; background: radial-gradient(circle at 50% 22%, #e0f0e4, #92bba6 72%); border: 1px solid #779d89; }
 .portrait img { display: block; width: 100%; height: auto; }
 .work { background: var(--dark); color: #f7faf6; padding-block: clamp(3.5rem, 7vw, 6rem); }
-.work .eyebrow, .work .tag, .stack { color: var(--mint); }
-.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 2.25rem; }
+.work .eyebrow, .work .tag { color: var(--mint); }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 .card { display: flex; flex-direction: column; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid #486455; border-radius: .65rem; background: #1a352b; }
-.card > p:not(.tag, .stack) { color: #e0e9e3; }
+.card > p:not(.tag) { color: #e0e9e3; }
 .card .tag, .roles .tag { margin: 0; }
-.result, .stack { border-top: 1px solid #526d5e; padding-top: .85rem; margin: auto 0 0; }
+.result { border-top: 1px solid #526d5e; padding-top: .85rem; margin: auto 0 0; }
 .result { display: flex; gap: .7rem; align-items: center; color: var(--mint); }
 .result strong { font: 2rem Georgia, serif; }
 .result span { font-size: .9rem; }
@@ -61,6 +61,8 @@ h3 { line-height: 1.2; margin: .45rem 0; font-size: clamp(1.22rem, 2.3vw, 1.65re
 footer { background: #e4eee3; }
 .contact { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; align-items: end; padding-block: 3.5rem; }
 @media (max-width: 48rem) {
+  .work .flagship { grid-template-columns: 1fr; }
+  .wafer { display: none; }
   .hero, .experience, .details { grid-template-columns: 1fr; }
   .portrait { width: min(70%, 19rem); }
   h1 { font-size: clamp(2.45rem, 9vw, 4.65rem); }
@@ -133,3 +135,33 @@ footer { background: #e4eee3; }
 @media (max-width: 36rem) {
   .employer { flex-direction: column; align-items: flex-start; gap: .75rem; }
 }
+
+.flagship {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  background: radial-gradient(circle at 83% 45%, #335d50, transparent 42%), #1a392f;
+}
+.flagship h3 { font: 400 clamp(1.8rem, 3.3vw, 3rem)/1.08 Georgia, serif; margin-top: 1rem; }
+.wafer {
+  width: 87%;
+  aspect-ratio: 1;
+  justify-self: center;
+  border-radius: 50%;
+  border: 4px double #e0fff2;
+  transform: rotate(-20deg) scaleY(.85);
+  box-shadow: 0 6px #72958a, 0 24px 40px #08271f99;
+  background:
+    repeating-linear-gradient(90deg, #12343299 0 1px, transparent 1px 7%),
+    repeating-linear-gradient(#12343299 0 1px, transparent 1px 7%),
+    conic-gradient(#7bb5b1, #dbf8ce, #7db9c9, #577c98, #d9ded0, #78bfb2, #7bb5b1);
+}
+.work .result { border: 0; padding: 1rem 0; gap: 1rem; }
+.result strong { font-size: 2.8rem; }
+.card details { border-top: 1px solid #526d5e; }
+.card > details { margin-top: auto; }
+.card summary { cursor: pointer; padding-top: .9rem; color: var(--mint); font-weight: 600; }
+.card summary:hover { text-decoration: underline; }
+.card details p { margin-bottom: 0; }
