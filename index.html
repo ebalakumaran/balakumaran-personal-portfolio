@@ -96,7 +96,7 @@
     <section class="experience wrap" id="experience" aria-labelledby="experience-title">
       <div>
         <p class="eyebrow">Experience</p>
-        <h2 id="experience-title">Where I’ve worked.</h2>
+        <h2 id="experience-title">Career timeline</h2>
       </div>
       <div class="roles">
         <article>
@@ -104,52 +104,70 @@
             <div class="company-logos"><img src="icons/asm.png" width="56" height="56" alt=""></div>
             <div>
               <p class="tag">Nov 2023 – Present</p>
-              <h3>ASM Technologies Limited</h3>
+              <h3 id="asm-title">ASM Technologies Limited</h3>
               <p class="role">Software Engineer &middot; Bangalore, India</p>
             </div>
           </header>
-          <ul>
-            <li><strong>Equipment control.</strong> I develop Python and C++ modules and Qt/QML interfaces for Evatec Equipment Control Software (ECS). I deliver features in Agile/Scrum teams, from development and integration through debugging and production release. Automating manual workflows reduced operator latency by 30%.</li>
-            <li><strong>System design.</strong> I work on multithreaded recipe, job and scheduler services within a layered, service-oriented architecture. These services communicate through events.</li>
-            <li><strong>Cloud deployment.</strong> I exposed AI and RAG features through REST APIs in a serverless FastAPI prototype. I integrated AWS Lambda and API Gateway and monitored the application with CloudWatch.</li>
-            <li><strong>Build automation.</strong> I developed Jenkins CI/CD and Docker workflows and configured EC2 and S3 environments for reproducible deployments.</li>
-            <li><strong>Troubleshooting.</strong> I built a retrieval-augmented generation (RAG) assistant that draws on Jira issues and engineering documentation to help engineers investigate incidents. Semantic search retrieves relevant passages so the language model can answer questions in context.</li>
-            <li><strong>Edge deployment.</strong> I designed and deployed a local RAG assistant on embedded hardware so field operators could access engineering information while troubleshooting equipment.</li>
-            <li><strong>Industrial analytics.</strong> I built Python pipelines to analyze equipment logs and detect anomalies. I extracted features and analyzed historical trends to predict failure risk, support predictive maintenance and forecast sales.</li>
-            <li><strong>Planning and demos.</strong> I worked with my manager, the site lead and the CEO during early project planning and demonstrated new software capabilities to stakeholders.</li>
-            <li><strong>Technical interviews.</strong> I assessed coding, problem-solving and technical depth in interviews for software development and test engineering roles.</li>
-            <li><strong>Knowledge sharing and recognition.</strong> I led AI and machine learning sessions for 1,000+ engineers across 5+ product lines. I received two Bright Mind Awards and the Arise Award.</li>
-          </ul>
+          <button class="view-role" type="button" aria-haspopup="dialog" aria-controls="asm" aria-describedby="asm-title">View details <span aria-hidden="true">&nearr;</span></button>
+          <dialog id="asm" aria-labelledby="asm-heading">
+            <form method="dialog">
+              <button autofocus aria-label="Close details">&times;</button>
+            </form>
+            <ul>
+              <li><strong>Equipment control.</strong> I develop Python and C++ modules and Qt/QML interfaces for Evatec Equipment Control Software (ECS). I deliver features in Agile/Scrum teams, from development and integration through debugging and production release. Automating manual workflows reduced operator latency by 30%.</li>
+              <li><strong>System design.</strong> I work on multithreaded recipe, job and scheduler services within a layered, service-oriented architecture. These services communicate through events.</li>
+              <li><strong>Cloud deployment.</strong> I exposed AI and RAG features through REST APIs in a serverless FastAPI prototype. I integrated AWS Lambda and API Gateway and monitored the application with CloudWatch.</li>
+              <li><strong>Build automation.</strong> I developed Jenkins CI/CD and Docker workflows and configured EC2 and S3 environments for reproducible deployments.</li>
+              <li><strong>Troubleshooting.</strong> I built a retrieval-augmented generation (RAG) assistant that draws on Jira issues and engineering documentation to help engineers investigate incidents. Semantic search retrieves relevant passages so the language model can answer questions in context.</li>
+              <li><strong>Edge deployment.</strong> I designed and deployed a local RAG assistant on embedded hardware so field operators could access engineering information while troubleshooting equipment.</li>
+              <li><strong>Industrial analytics.</strong> I built Python pipelines to analyze equipment logs and detect anomalies. I extracted features and analyzed historical trends to predict failure risk, support predictive maintenance and forecast sales.</li>
+              <li><strong>Planning and demos.</strong> I worked with my manager, the site lead and the CEO during early project planning and demonstrated new software capabilities to stakeholders.</li>
+              <li><strong>Technical interviews.</strong> I assessed coding, problem-solving and technical depth in interviews for software development and test engineering roles.</li>
+              <li><strong>Knowledge sharing and recognition.</strong> I led AI and machine learning sessions for 1,000+ engineers across 5+ product lines. I received two Bright Mind Awards and the Arise Award.</li>
+            </ul>
+          </dialog>
         </article>
         <article>
           <header class="employer">
             <div class="company-logos"><img src="icons/commscope.jpg" width="56" height="56" alt=""></div>
             <div>
               <p class="tag">Jul 2022 – Nov 2023</p>
-              <h3>CommScope ARRIS <small>(formerly Motorola India)</small></h3>
+              <h3 id="commscope-title">CommScope ARRIS <small>(formerly Motorola India)</small></h3>
               <p class="role">Software Engineer · Intern and Full-Time &middot; Bangalore, India</p>
             </div>
           </header>
-          <ul>
-            <li><strong>Embedded IoT.</strong> I developed a machine learning controller that enabled modem hardware to optimize its own behavior. I used Python, AWS RDS, Docker and Linux. A patent application was filed for the controller.</li>
-            <li><strong>Capacity planning.</strong> I built a PHP, MySQL and Python application that reduced manual planning cycles by 60%. Automating reports with Jenkins and Python saved more than two hours a day.</li>
-            <li><strong>Defect triage.</strong> I combined Universal Sentence Encoder, TF-IDF and cosine similarity to help 20+ QA engineers find related defects. The search tool reduced triage time by 35%.</li>
-            <li><strong>Test automation.</strong> I increased Selenium test coverage from 0% to over 80% and improved QA throughput by 45%.</li>
-          </ul>
+          <button class="view-role" type="button" aria-haspopup="dialog" aria-controls="commscope" aria-describedby="commscope-title">View details <span aria-hidden="true">&nearr;</span></button>
+          <dialog id="commscope" aria-labelledby="commscope-heading">
+            <form method="dialog">
+              <button autofocus aria-label="Close details">&times;</button>
+            </form>
+            <ul>
+              <li><strong>Embedded IoT.</strong> I developed a machine learning controller that enabled modem hardware to optimize its own behavior. I used Python, AWS RDS, Docker and Linux. A patent application was filed for the controller.</li>
+              <li><strong>Capacity planning.</strong> I built a PHP, MySQL and Python application that reduced manual planning cycles by 60%. Automating reports with Jenkins and Python saved more than two hours a day.</li>
+              <li><strong>Defect triage.</strong> I combined Universal Sentence Encoder, TF-IDF and cosine similarity to help 20+ QA engineers find related defects. The search tool reduced triage time by 35%.</li>
+              <li><strong>Test automation.</strong> I increased Selenium test coverage from 0% to over 80% and improved QA throughput by 45%.</li>
+            </ul>
+          </dialog>
         </article>
         <article>
           <header class="employer">
             <div class="company-logos"><img src="icons/devtown.jpg" width="56" height="56" alt=""><img src="icons/edusera.jpg" width="56" height="56" alt=""></div>
             <div>
               <p class="tag">Aug 2021 – Nov 2021</p>
-              <h3>Devtown &amp; Edusera</h3>
+              <h3 id="devtown-title">Devtown &amp; Edusera</h3>
               <p class="role">Software Engineering Intern &middot; Remote</p>
             </div>
           </header>
-          <ul>
-            <li><strong>Full-stack development.</strong> I developed 3+ web applications using the MERN stack, with React interfaces, Node.js and Express.js backends, and MongoDB for data storage.</li>
-            <li><strong>Programming assessments.</strong> I created 50+ C programming assessments and wrote automated test suites to check solutions.</li>
-          </ul>
+          <button class="view-role" type="button" aria-haspopup="dialog" aria-controls="devtown" aria-describedby="devtown-title">View details <span aria-hidden="true">&nearr;</span></button>
+          <dialog id="devtown" aria-labelledby="devtown-heading">
+            <form method="dialog">
+              <button autofocus aria-label="Close details">&times;</button>
+            </form>
+            <ul>
+              <li><strong>Full-stack development.</strong> I developed 3+ web applications using the MERN stack, with React interfaces, Node.js and Express.js backends, and MongoDB for data storage.</li>
+              <li><strong>Programming assessments.</strong> I created 50+ C programming assessments and wrote automated test suites to check solutions.</li>
+            </ul>
+          </dialog>
         </article>
       </div>
     </section>
@@ -334,6 +352,24 @@
       </div>
     </div>
   </footer>
+  <script>
+    for (const button of document.querySelectorAll('.view-role')) {
+      const dialog = document.getElementById(button.getAttribute('aria-controls'));
+      const header = button.previousElementSibling.cloneNode(true);
+      header.querySelector('h3').id = dialog.id + '-heading';
+      dialog.querySelector('form').prepend(header);
+      button.addEventListener('click', () => {
+        dialog.showModal();
+        dialog.scrollTop = 0;
+      });
+      dialog.addEventListener('click', event => {
+        if (event.target !== dialog) return;
+        const bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+      });
+    }
+  </script>
 </body>
 </html>
 
